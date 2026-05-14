@@ -1,0 +1,36 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.gradle.userdev' version '7.1.25'
+}
+
+version = '1.0.0'
+group = 'dev.local.create_accessories_compat'
+
+base {
+    archivesName = 'Create-Accessories-Compat'
+}
+
+tasks.named('jar', Jar).configure {
+    archiveVersion = ''
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+repositories {
+    maven { url = 'https://maven.neoforged.net/releases' }
+    maven { url = 'https://maven.theillusivec4.top/' }
+    maven { url = 'https://maven.wispforest.io/releases' }
+    maven { url = 'https://maven.su5ed.dev/releases' }
+    maven { url = 'https://maven.fabricmc.net' }
+    maven { url = 'https://maven.shedaniel.me/' }
+}
+
+dependencies {
+    implementation 'net.neoforged:neoforge:21.1.200'
+    compileOnly 'top.theillusivec4.curios:curios-neoforge:9.2.2+1.21.1:api'
+    compileOnly 'io.wispforest:accessories-neoforge:1.1.0-beta.53+1.21.1'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}

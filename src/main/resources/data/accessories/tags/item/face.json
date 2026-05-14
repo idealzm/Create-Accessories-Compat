@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "create:goggles",
+      "required": false
+    },
+    {
+      "id": "aeronautics:aviators_goggles",
+      "required": false
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+modLoader = "javafml"
+loaderVersion = "[1,)"
+license = "MIT"
+
+[[mods]]
+modId = "create_accessories_compat"
+version = "1.0.0"
+displayName = "Create Accessories Compat"
+logoFile = "mod_logo.png"
+authors = "idealzm"
+description = '''Adds Curios and Accessories support for Create and Create Aeronautics goggles.'''
+
+[[dependencies.create_accessories_compat]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,1.21.2)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.create_accessories_compat]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.create_accessories_compat]]
+modId = "create"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.create_accessories_compat]]
+modId = "aeronautics"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.create_accessories_compat]]
+modId = "curios"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
+
+[[dependencies.create_accessories_compat]]
+modId = "accessories"
+type = "optional"
+ordering = "AFTER"
+side = "BOTH"
